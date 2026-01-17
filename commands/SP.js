@@ -5,10 +5,7 @@
   auto_retry_time: 
   folder: 
   answer: *SEND YOUR START IMAGE 📷*
-
-  <<KEYBOARD
-
-  KEYBOARD
+  keyboard: 
   aliases: 
   group: 
 CMD*/

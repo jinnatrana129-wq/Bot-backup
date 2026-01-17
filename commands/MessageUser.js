@@ -5,10 +5,7 @@
   auto_retry_time: 
   folder: 
   answer: *🛠Enter User id?*
-
-  <<KEYBOARD
-
-  KEYBOARD
+  keyboard: 
   aliases: 
   group: 
 CMD*/
