@@ -4,14 +4,8 @@
   need_reply: false
   auto_retry_time: 
   folder: 
-
-  <<ANSWER
-
-  ANSWER
-
-  <<KEYBOARD
-
-  KEYBOARD
+  answer: 
+  keyboard: 
   aliases: 
   group: 
 CMD*/
@@ -25,4 +19,3 @@ if (user.telegramid == currentAdmin || user.telegramid == ""+currentAdmin+"") {
 } else {
   Bot.sendMessage("❌ You are not authorized to use this command.");
 }
-

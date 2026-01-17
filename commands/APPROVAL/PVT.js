@@ -3,12 +3,9 @@
   help: 
   need_reply: true
   auto_retry_time: 
-  folder: APPROVAL 
+  folder: APPROVAL
   answer: *SEND YOUR PVT CHANNEL LINK 🖇️*
-
-  <<KEYBOARD
-
-  KEYBOARD
+  keyboard: 
   aliases: 
   group: 
 CMD*/

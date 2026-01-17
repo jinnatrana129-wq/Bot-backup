@@ -1,5 +1,5 @@
-# PVT_COLLECTION_BOT - chat bot
-It is repository for chat bot: [@PVT_COLLECTION_BOT](https://t.me/PVT_COLLECTION_BOT)
+# FINALLY SUCCESSFUL BOT  - chat bot
+It is repository for chat bot: [@FINALLY SUCCESSFUL BOT ](https://t.me/FINALLY SUCCESSFUL BOT )
 
 ## What it is?
 This repository can be imported to [Bots.Business](https://bots.business) as a worked chat bot.

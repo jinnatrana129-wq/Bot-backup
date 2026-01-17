@@ -10,10 +10,7 @@
 
 SEND QR URL NOT IMAGE 🚫*
   ANSWER
-
-  <<KEYBOARD
-
-  KEYBOARD
+  keyboard: 
   aliases: 
   group: 
 CMD*/

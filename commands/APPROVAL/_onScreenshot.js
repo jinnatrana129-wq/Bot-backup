@@ -3,8 +3,8 @@
   help: 
   need_reply: true
   auto_retry_time: 
-  folder: APPROVAL 
-  answer: *📝 Kindly Send Payment Full Screenshot*
+  folder: APPROVAL
+  answer: *📸 ᴋɪɴᴅʟʏ ꜱᴇɴᴅ ᴘᴀʏᴍᴇɴᴛ ꜱᴄʀᴇᴇɴꜱʜᴏᴛ ᴛᴏ ᴠᴇʀɪꜰʏ*
 
   <<KEYBOARD
 
