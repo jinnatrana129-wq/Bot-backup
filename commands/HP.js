@@ -5,10 +5,7 @@
   auto_retry_time: 
   folder: 
   answer: *SEND PREMIUM PROOF LINK 🖇️*
-
-  <<KEYBOARD
-
-  KEYBOARD
+  keyboard: 
   aliases: 
   group: 
 CMD*/

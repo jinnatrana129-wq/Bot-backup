@@ -4,14 +4,8 @@
   need_reply: true
   auto_retry_time: 
   folder: 
-
-  <<ANSWER
-
-  ANSWER
-
-  <<KEYBOARD
-
-  KEYBOARD
+  answer: 
+  keyboard: 
   aliases: 
   group: 
 CMD*/
@@ -38,4 +32,3 @@ if (!isNaN(newAdminID)) {
   // Wapas maangna agar galat hai
   Bot.runCommand("save_new_admin");
 }
-

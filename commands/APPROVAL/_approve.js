@@ -3,15 +3,9 @@
   help: 
   need_reply: false
   auto_retry_time: 
-  folder: APPROVAL 
-
-  <<ANSWER
-
-  ANSWER
-
-  <<KEYBOARD
-
-  KEYBOARD
+  folder: APPROVAL
+  answer: 
+  keyboard: 
   aliases: 
   group: 
 CMD*/

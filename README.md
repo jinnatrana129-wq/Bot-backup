@@ -1,5 +1,5 @@
-# PVT_COLLECTION_BOT - chat bot
-It is repository for chat bot: [@PVT_COLLECTION_BOT](https://t.me/PVT_COLLECTION_BOT)
+# PVmcddb doowia - chat bot
+It is repository for chat bot: [@PVmcddb doowia](https://t.me/PVmcddb doowia)
 
 ## What it is?
 This repository can be imported to [Bots.Business](https://bots.business) as a worked chat bot.
